@@ -1,2 +1,6 @@
 Hello?
+<<<<<<< HEAD
 Dasha!
+=======
+people!
+>>>>>>> 2
